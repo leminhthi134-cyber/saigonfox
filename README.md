@@ -52,7 +52,10 @@
     <div class="container">
         <div id="slide1" class="slide active">
             <h1>Slide 1: Wellcome!</h1>
-            <p>Trí tuệ nhân tạo (AI) là lĩnh vực khoa học máy tính tập trung vào việc tạo ra máy móc có khả năng suy nghĩ và học hỏi như con người. AI đang thay đổi cách chúng ta sống và làm việc.</p>
+            <p>🌿 Chào mừng bạn đến với SaiGonFox – server Minecraft chill và vui nhất!
+Nơi mọi người hòa đồng, thân thiện, vui vẻ và cùng nhau xây dựng một thế giới đầy màu sắc ✨
+Server có hệ thống claim đất bảo vệ công trình, shop mua bán tiện lợi, cùng nhiều tính năng thú vị khác như sethome, event và v.v 🏡💰
+Dù bạn muốn chill, xây nhà hay giao lưu cùng bạn bè, SaiGonFox luôn là nơi lý tưởng để thư giãn và tận hưởng Minecraft theo cách của riêng bạn 🌈</p>
         </div>
         <div id="slide2" class="slide">
             <h1>Slide 2: ip server</h1>
