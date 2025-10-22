@@ -77,7 +77,7 @@ TUYỆT ĐỐI TÔN TRỌNG ADMIN, tôn trọng tất cả mọi người trong 
         </div>
         <div id="slide4" class="slide">
             <h1>Slide 4: discord server 🎮 </h1>
-            <p>//https://discord.com/invite/5uba2WPr// ❤️❤️</p>
+            <p>https://discord.com/invite/5uba2WPr ❤️❤️</p>
         </div>
         <div id="slide5" class="slide">
             <h1>Slide 5: link vô box chính chúc bạn chơi vui vẻ 🤩</h1>
